@@ -1,0 +1,8 @@
+# dsh-atfile bundle patch: mount the loader row so the web roster scans the
+# package into window.__DSH_BOOT__ (browser half served at
+# /plugins/dsh-atfile/client.js); the host half registers the
+# /dsh-atfile/list workspace-listing route once the fs/webServer services
+# exist.
+- insert:
+    - id: dsh-atfile
+      name: 'dsh-atfile'
